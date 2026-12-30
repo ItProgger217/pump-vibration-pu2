@@ -1,0 +1,17 @@
+run_id,order_violations,exact_duplicates,blank,err,out_of_range,missing,timestamp_errors
+even-low-1,1,1,1,1,1,1,2
+even-low-2,1,1,1,1,1,1,2
+even-low-3,1,1,1,1,1,1,2
+even-low-4,1,1,1,1,1,1,2
+even-high-1,1,1,1,1,1,1,2
+even-high-2,1,1,1,1,1,1,2
+even-high-3,1,1,1,1,1,1,2
+even-high-4,1,1,1,1,1,1,2
+odd-low-1,1,1,1,1,1,1,2
+odd-low-2,1,1,1,1,1,1,2
+odd-low-3,1,1,1,1,1,1,2
+odd-low-4,1,1,1,1,1,1,2
+odd-high-1,1,1,1,1,1,1,2
+odd-high-2,1,1,1,1,1,1,2
+odd-high-3,1,1,1,1,1,1,2
+odd-high-4,1,1,1,1,1,1,2
