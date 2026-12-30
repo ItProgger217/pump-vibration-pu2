@@ -1,0 +1,17 @@
+run_id,variant,mode,repeat,fs_hz,n_samples,sensitivity_mv_per_mm_s,gain
+even-low-1,even,low,1,256,1024,4.0,50
+even-low-2,even,low,2,256,1024,4.0,50
+even-low-3,even,low,3,256,1024,4.0,50
+even-low-4,even,low,4,256,1024,4.0,50
+even-high-1,even,high,1,256,1024,4.0,40
+even-high-2,even,high,2,256,1024,4.0,40
+even-high-3,even,high,3,256,1024,4.0,40
+even-high-4,even,high,4,256,1024,4.0,40
+odd-low-1,odd,low,1,256,1024,4.0,50
+odd-low-2,odd,low,2,256,1024,4.0,50
+odd-low-3,odd,low,3,256,1024,4.0,50
+odd-low-4,odd,low,4,256,1024,4.0,50
+odd-high-1,odd,high,1,256,1024,4.0,40
+odd-high-2,odd,high,2,256,1024,4.0,40
+odd-high-3,odd,high,3,256,1024,4.0,40
+odd-high-4,odd,high,4,256,1024,4.0,40
